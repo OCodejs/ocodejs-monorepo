@@ -1,0 +1,13 @@
+{
+  "$schema":"node_modules/wrangler/config-schema.json",
+  "name":"ocodejs-mcp-oauth-staging",
+  "main":"src/index.ts",
+  "compatibility_date":"2026-12-06",
+  "compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],
+  "vars":{
+    "MCP_RESOURCE":"https://ocodejs-mcp-oauth-staging.ocodejs-auth-staging.workers.dev/mcp",
+    "GITHUB_REDIRECT_URI":"https://ocodejs-mcp-oauth-staging.ocodejs-auth-staging.workers.dev/callback"
+  },
+  "kv_namespaces":[{"binding":"OAUTH_KV","id":"e4da7736ce504cd181677c4b57c1ca89"}],
+  "observability":{"enabled":true}
+}
