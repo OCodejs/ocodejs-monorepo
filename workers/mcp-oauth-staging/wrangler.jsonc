@@ -5,10 +5,9 @@
   "compatibility_date":"2026-12-06",
   "compatibility_flags":["nodejs_compat","global_fetch_strictly_public"],
   "vars":{
-    "MCP_RESOURCE":"https://ocodejs-mcp-oauth-staging.huynhthuongg2505-f9b.workers.dev/mcp",
-    "GITHUB_REDIRECT_URI":"https://ocodejs-mcp-oauth-staging.huynhthuongg2505-f9b.workers.dev/callback"
+    "MCP_RESOURCE":"https://ocodejs-mcp-oauth-staging.ocodejs-auth-staging.workers.dev/mcp",
+    "GITHUB_REDIRECT_URI":"https://ocodejs-mcp-oauth-staging.ocodejs-auth-staging.workers.dev/callback"
   },
-  "kv_namespaces":[{"binding":"OAUTH_KV","id":"23640e93e0534ba0a70f4910eaa24bfc"}],
-  "observability":{"enabled":true},
-  "secrets":{"required":["GITHUB_CLIENT_ID","GITHUB_CLIENT_SECRET","COOKIE_ENCRYPTION_KEY"]}
+  "kv_namespaces":[{"binding":"OAUTH_KV","id":"e4da7736ce504cd181677c4b57c1ca89"}],
+  "observability":{"enabled":true}
 }
