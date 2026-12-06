@@ -228,5 +228,5 @@ export default new OAuthProvider<Env>({
   tokenEndpoint: "/token",
   scopesSupported: ["mcp:read", "mcp:write", "offline_access"],
   requiredScopes: ["mcp:read"],
-  resourceMetadata: { resource: "https://ocodejs-mcp-oauth-staging.huynhthuongg2505-f9b.workers.dev/mcp" }
+  resourceMetadata: { resource: "https://ocodejs-mcp-oauth-staging.ocodejs-auth-staging.workers.dev/mcp" }
 });
